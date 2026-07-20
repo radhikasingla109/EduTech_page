@@ -1,0 +1,40 @@
+* {
+    background-color: black;
+}
+
+.heading {
+    color:aquamarine;
+    text-align: center;
+    flex-direction: row;
+}
+.heading2 {
+    color: aqua;
+    text-align: center;
+}
+div {
+    border-color: papayawhip;
+    border-width: 2px;
+    border-style: solid;
+    height: auto;
+    width: auto;
+}
+button {
+    color: aliceblue;
+    font-size: 20px;
+    margin-left:10px ;
+    border-color: bisque;
+}
+ul {
+    color: aliceblue;
+    font-size: large;
+}
+img {
+    height: 200px;
+    flex:1;
+    flex-direction: row;
+    text-align: center;
+    
+    /* justify-content: baseline; */
+
+
+}
